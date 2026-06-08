@@ -21,5 +21,5 @@ doi = {https://doi.org/10.1016/j.optlastec.2026.115489},
 url = {https://www.sciencedirect.com/science/article/pii/S0030399226008406},
 author = {Liang Wang and Yang Yang and Lei Zhang and Xingchen Zhang and Zhishe Wang}
  ```
-If you have any question, please email to me (wangzs@tyust.edu.cn or qiwq@stu.tyust.edu.cn).
+If you have any question, please email to me (wangzs@tyust.edu.cn or wangl@stu.tyust.edu.cn).
 
