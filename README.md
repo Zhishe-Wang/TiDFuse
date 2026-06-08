@@ -1,4 +1,4 @@
-# # TiDFuse: Text-interactive diffusion model for infrared and visible image fusion
+## TiDFuse: Text-interactive diffusion model for infrared and visible image fusion
 Liang Wang, Yang Yang, Lei Zhang, Xingchen Zhang, Zhishe Wang 
 
 [paper](https://www.sciencedirect.com/science/article/abs/pii/S0030399226008406)
