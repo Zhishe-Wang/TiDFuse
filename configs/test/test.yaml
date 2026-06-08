@@ -1,0 +1,45 @@
+model:
+  net:
+    target: model.net.TiDFuse
+    params:
+      unet_cfg:
+        resblock_updown: False
+        use_checkpoint: True
+        image_size: 256 # unused
+        in_channels: 8
+        out_channels: 4
+        model_channels: 32
+        attention_resolutions: [4, 2, 1]
+        num_res_blocks: 2
+        channel_mult: [ 1, 2, 4]
+        num_head_channels: 32 # need to fix for flash-attn
+        transformer_depth: 1
+
+      LE_cfg:
+        in_ch: 1
+        out_ch: 1
+        ch: 32
+        ch_mult: [ 1,2,4 ]
+        embed_dim: 4
+
+      LD_cfg:
+        in_ch: 2
+        out_ch: 1
+        ch: 32
+        ch_mult: [ 1,2,4 ]
+        embed_dim: 4
+
+
+  diffusion:
+    target: model.gaussian_diffusion.Diffusion
+    params:
+      linear_start: 0.0001
+      linear_end: 0.02
+      timesteps: 1000
+
+train:
+  learning_rate: 1e-4
+
+test:
+  modo_path: 'C:\Users\image fusion\Desktop\TiDFuse\experiment\checkpoints/md.pt'
+
